@@ -1,0 +1,38 @@
+modLoader = "javafml"
+loaderVersion = "[2,)"
+#issueTrackerURL = ""
+license = "All Rights Reserved"
+
+[[mods]]
+modId = "moreacurateblockmodels"
+version = "${version}"
+displayName = "MoreAcurateBlockModels"
+authors = ""
+description = '''
+
+'''
+#logoFile = ""
+
+[[dependencies.moreacurateblockmodels]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.moreacurateblockmodels]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.11,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.moreacurateblockmodels]]
+modId = "architectury"
+type = "required"
+versionRange = "[19.0.1,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[mixins]]
+config = "moreacurateblockmodels.mixins.json"
