@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "id": "moreacurateblockmodels",
+  "id": "moreaccurateblockmodels",
   "version": "${version}",
-  "name": "MoreAcurateBlockModels",
+  "name": "MoreAccurateBlockModels",
   "description": "",
   "authors": [
     ""
@@ -11,18 +11,18 @@
     "homepage": ""
   },
   "license": "All-Rights-Reserved",
-  "icon": "assets/moreacurateblockmodels/icon.png",
+  "icon": "assets/moreaccurateblockmodels/icon.png",
   "environment": "*",
   "entrypoints": {
     "main": [
-      "de.tzblockbuster.moreacurateblockmodels.fabric.MoreacurateblockmodelsFabric"
+      "de.tzblockbuster.moreaccurateblockmodels.fabric.MoreAccurateBlockModelsFabric"
     ],
     "client": [
-      "de.tzblockbuster.moreacurateblockmodels.fabric.client.MoreacurateblockmodelsFabricClient"
+      "de.tzblockbuster.moreaccurateblockmodels.fabric.client.MoreAccurateBlockModelsFabricClient"
     ]
   },
   "mixins": [
-    "moreacurateblockmodels.mixins.json"
+    "moreaccurateblockmodels.mixins.json"
   ],
   "depends": {
     "fabricloader": ">=0.18.4",

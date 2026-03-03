@@ -1,12 +1,12 @@
-package de.tzblockbuster.moreacurateblockmodels.neoforge;
+package de.tzblockbuster.moreaccurateblockmodels.neoforge;
 
-import de.tzblockbuster.moreacurateblockmodels.Moreacurateblockmodels;
+import de.tzblockbuster.moreaccurateblockmodels.MoreAccurateBlockModels;
 import net.neoforged.fml.common.Mod;
 
-@Mod(Moreacurateblockmodels.MOD_ID)
-public final class MoreacurateblockmodelsNeoForge {
-    public MoreacurateblockmodelsNeoForge() {
+@Mod(MoreAccurateBlockModels.MOD_ID)
+public final class MoreAccurateBlockModelsNeoForge {
+    public MoreAccurateBlockModelsNeoForge() {
         // Run our common setup.
-        Moreacurateblockmodels.init();
+        MoreAccurateBlockModels.init();
     }
 }

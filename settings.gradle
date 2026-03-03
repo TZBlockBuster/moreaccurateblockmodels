@@ -7,7 +7,7 @@ pluginManagement {
     }
 }
 
-rootProject.name = 'moreacurateblockmodels'
+rootProject.name = 'moreaccurateblockmodels'
 
 include 'common'
 include 'fabric'

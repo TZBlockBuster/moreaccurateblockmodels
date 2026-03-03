@@ -1,11 +1,13 @@
 {
   "required": true,
-  "package": "de.tzblockbuster.moreacurateblockmodels.mixin",
+  "package": "de.tzblockbuster.moreaccurateblockmodels.mixin",
   "compatibilityLevel": "JAVA_21",
   "minVersion": "0.8",
   "client": [
   ],
   "mixins": [
+    "DoorBlockMixin",
+    "TrapDoorBlockMixin"
   ],
   "injectors": {
     "defaultRequire": 1

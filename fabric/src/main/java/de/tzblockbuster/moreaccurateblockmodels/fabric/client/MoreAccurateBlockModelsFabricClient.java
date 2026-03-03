@@ -1,4 +1,4 @@
-package de.tzblockbuster.moreacurateblockmodels.fabric.client;
+package de.tzblockbuster.moreaccurateblockmodels.fabric.client;
 
 import net.fabricmc.api.ClientModInitializer;
 

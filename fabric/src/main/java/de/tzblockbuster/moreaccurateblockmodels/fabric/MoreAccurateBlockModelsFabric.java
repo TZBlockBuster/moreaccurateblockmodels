@@ -1,6 +1,6 @@
-package de.tzblockbuster.moreacurateblockmodels.fabric;
+package de.tzblockbuster.moreaccurateblockmodels.fabric;
 
-import de.tzblockbuster.moreacurateblockmodels.Moreacurateblockmodels;
+import de.tzblockbuster.moreaccurateblockmodels.MoreAccurateBlockModels;
 import net.fabricmc.api.ModInitializer;
 
 public final class MoreAccurateBlockModelsFabric implements ModInitializer {
@@ -11,6 +11,6 @@ public final class MoreAccurateBlockModelsFabric implements ModInitializer {
         // Proceed with mild caution.
 
         // Run our common setup.
-        Moreacurateblockmodels.init();
+        MoreAccurateBlockModels.init();
     }
 }
